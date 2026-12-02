@@ -1,0 +1,2 @@
+-- frame-forge — minimal Lua helper module
+-- Author: @violetgatehq
